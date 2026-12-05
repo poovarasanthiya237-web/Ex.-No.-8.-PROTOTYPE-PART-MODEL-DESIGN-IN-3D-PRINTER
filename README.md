@@ -27,7 +27,8 @@
 ### Step 4.:- select the Move option for design print position in build tack plate and then after select the Rotate option for rotate the design easily printed and used low print material as shown in below figure.
 
 
-<img width="976" height="613" alt="Screenshot 2026-12-02 160537" src="https://github.com/user-attachments/assets/c27787b6-68a7-486d-8ab2-72e95423687a" />
+<img width="1538" height="748" alt="Screenshot (75)" src="https://github.com/user-attachments/assets/18c2c4fd-822f-48a9-82a9-bb074bec2d64" />
+
 <img width="1494" height="766" alt="Screenshot (85)" src="https://github.com/user-attachments/assets/686f5598-722c-427b-b4ac-63627fa52e33" />
 
 
